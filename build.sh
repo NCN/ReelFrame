@@ -12,7 +12,7 @@ if [[ ! -s .build/ReelFrame.icns || Tools/Icon.swift -nt .build/ReelFrame.icns ]
 fi
 mkdir -p "$bundle/MacOS" "$bundle/Resources"
 cp Info.plist "$bundle/Info.plist"
-cp .build/ReelFrame.icns "$bundle/Resources/"
+cp LICENSE .build/ReelFrame.icns "$bundle/Resources/"
 install -m 755 .build/ReelFrame "$bundle/MacOS/ReelFrame"
 codesign --force --sign - --timestamp=none ReelFrame.app
 codesign --verify --strict --verbose=2 ReelFrame.app

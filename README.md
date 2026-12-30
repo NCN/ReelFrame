@@ -34,3 +34,7 @@ bash Tests/windows.sh
 The media checks encode synthetic frames and PCM samples, then decode and verify the results. The window checks render only the app's own views offscreen and simulate dragging a selection. To also test Vision, pass the 512 × 512 [scikit-image astronaut fixture](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut) as the first argument to `Tests/windows.sh`. None of these checks opens a webcam, listens to a microphone, or captures the desktop. Tests and build caches live under `.build`.
 
 For a live check, select a known screen landmark at each edge, say a short phrase with a visible clap, move the camera while a page is still, then scroll and stop. Play back the MP4 to check the crop, speech timing, mask edges, pointer, and absence of controls.
+
+## License
+
+ReelFrame is licensed under the [MIT License](LICENSE).
