@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>ReelFrame</string>
+    <key>CFBundleDisplayName</key><string>ReelFrame</string>
+    <key>CFBundleIdentifier</key><string>ca.hellonathan.ReelFrame</string>
+    <key>CFBundleExecutable</key><string>ReelFrame</string>
+    <key>CFBundleIconFile</key><string>ReelFrame.icns</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>LSMinimumSystemVersion</key><string>15.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSCameraUseContinuityCameraDeviceType</key><true/>
+    <key>NSCameraUsageDescription</key>
+    <string>Show your live camera over the area you select. Background removal runs on this Mac.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Check your microphone level in the preview and record your voice with your demo.</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>Record the screen area you choose and save it to an MP4 on your Mac.</string>
+</dict>
+</plist>
